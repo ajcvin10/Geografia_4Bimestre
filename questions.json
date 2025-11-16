@@ -1,0 +1,470 @@
+[
+  {
+    "id": "q1",
+    "pergunta": "O século XVI foi um século importante para a evolução da cartografia. Explique por que os mapas evoluíram muito neste século. Avanços tecnológicos e grandes navegações impulsionaram a precisão cartográfica. Qual das alternativas abaixo melhor explica esse período de evolução?",
+    "opcoes": [
+      "O surgimento da fotografia aérea e de novos equipamentos de medição, como o GPS.",
+      "A invenção da imprensa que permitiu a distribuição massiva de mapas, incentivando sua criação.",
+      "A Era das Grandes Navegações e a necessidade de rotas mais precisas, juntamente com o desenvolvimento de instrumentos como a bússola e o astrolábio.",
+      "A descoberta de novos continentes, que forçou os cartógrafos a redesenhar completamente o mundo.",
+      "A popularização dos mapas como item de decoração, aumentando a demanda por ilustrações detalhadas.",
+      "O estabelecimento de acordos internacionais para a padronização das projeções cartográficas.",
+      "A fundação das primeiras universidades dedicadas exclusivamente ao estudo da cartografia.",
+      "A influência de filósofos renascentistas que defendiam a representação artística da geografia."
+    ],
+    "respostaCorreta": "A Era das Grandes Navegações e a necessidade de rotas mais precisas, juntamente com o desenvolvimento de instrumentos como a bússola e o astrolábio.",
+    "imagem": "figura01.png",
+    "feedbackCorreto": "Exato! As Grandes Navegações impulsionaram a busca por mapas mais precisos e o desenvolvimento de novas tecnologias cartográficas no século XVI. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "Revise o contexto histórico! A evolução da cartografia no século XVI está diretamente ligada à Era das Grandes Navegações e ao avanço de instrumentos de navegação. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q2",
+    "pergunta": "Como os mapas atuais conseguem representar a superfície terrestre com tanta precisão (em relação a mapas antigos)?",
+    "opcoes": [
+      "O uso exclusivo de dados coletados por exploradores terrestres em expedições de longa duração.",
+      "A adoção de técnicas de desenho à mão livre que permitem uma interpretação mais artística da geografia.",
+      "A utilização de imagens de satélite, sensoriamento remoto, sistemas de posicionamento global (GPS) e sistemas de informação geográfica (SIG).",
+      "O aprimoramento das habilidades de navegação por estrelas, que possibilitam uma marcação mais exata dos pontos geográficos.",
+      "A replicação de mapas antigos com pequenos ajustes baseados em relatos de viajantes modernos.",
+      "A consulta a antigos manuscritos e livros de navegação para revalidar informações geográficas.",
+      "A eliminação de projeções cartográficas em favor de modelos tridimensionais físicos do planeta.",
+      "A dependência unicamente de informações geológicas para determinar as características da superfície."
+    ],
+    "respostaCorreta": "A utilização de imagens de satélite, sensoriamento remoto, sistemas de posicionamento global (GPS) e sistemas de informação geográfica (SIG).",
+    "imagem": "figura01.png",
+    "feedbackCorreto": "Correto! A precisão dos mapas modernos é resultado da fusão de tecnologias avançadas como satélites e SIG. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "A precisão cartográfica atual é fruto de tecnologias modernas como imagens de satélite, sensoriamento remoto, GPS e SIG. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q3",
+    "pergunta": "Para ler corretamente um mapa, precisamos compreender as informações que ele apresenta. Os elementos cartográficos nos auxiliam a fazer a leitura adequada de um mapa. Considerando os elementos cartográficos essenciais para a leitura de um mapa (título, fonte, rosa dos ventos, legenda e escala), qual seria a importância de um desses elementos para a correta interpretação de áreas representadas?",
+    "opcoes": [
+      "O título, pois ele descreve detalhadamente o processo de criação do mapa.",
+      "A fonte, que indica os métodos de coleta de dados usados pelos cartógrafos.",
+      "A rosa dos ventos, que é fundamental para a correta orientação espacial do leitor em relação aos pontos cardeais e colaterais.",
+      "A legenda, que apenas serve para embelezar o mapa com símbolos coloridos e desnecessários.",
+      "A escala, que permite ao leitor identificar o nome dos principais rios e cidades.",
+      "O título, que serve para expressar a opinião pessoal do autor do mapa sobre a região.",
+      "A rosa dos ventos, que é um elemento decorativo sem função prática na leitura de mapas modernos.",
+      "A fonte, que detalha os custos de produção do mapa e sua lucratividade."
+    ],
+    "respostaCorreta": "A rosa dos ventos, que é fundamental para a correta orientação espacial do leitor em relação aos pontos cardeais e colaterais.",
+    "imagem": "figura02.png",
+    "feedbackCorreto": "Isso mesmo! A rosa dos ventos é crucial para a orientação, indicando os pontos cardeais no mapa. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "Lembre-se da importância da rosa dos ventos para a orientação espacial; ela não é um mero adorno. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q4",
+    "pergunta": "A escala é o elemento cartográfico que indica quantas vezes o espaço real foi reduzido. Qual o tipo de escala presente em um mapa que utiliza uma barra com segmentos marcando distâncias em quilômetros, como '350 km' e '700 km'?",
+    "opcoes": [
+      "Escala de cores.",
+      "Escala de projeção.",
+      "Escala pictórica.",
+      "Escala gráfica.",
+      "Escala numérica.",
+      "Escala verbal.",
+      "Escala de latitude.",
+      "Escala de longitude."
+    ],
+    "respostaCorreta": "Escala gráfica.",
+    "imagem": "figura03.png",
+    "feedbackCorreto": "Correto! Uma barra segmentada com indicação de distâncias reais é a representação de uma escala gráfica. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "Quando a escala é mostrada por uma barra que permite medir diretamente distâncias no mapa, ela é chamada de escala gráfica. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q5",
+    "pergunta": "Considerando uma escala gráfica onde 1 cm no mapa representa 350 km na realidade, quantos quilômetros na realidade 1 cm no mapa representa?",
+    "opcoes": [
+      "35 km.",
+      "70 km.",
+      "175 km.",
+      "350 km.",
+      "700 km.",
+      "1000 km.",
+      "10 km.",
+      "1 km."
+    ],
+    "respostaCorreta": "350 km.",
+    "imagem": "figura03.png",
+    "feedbackCorreto": "Muito bem! A leitura direta da escala gráfica indica que 1 cm no mapa equivale a 350 km no terreno. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "A interpretação de uma escala gráfica como esta é direta: o valor indicado para 1 cm na régua corresponde à distância real. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q6",
+    "pergunta": "Supondo que, em um mapa com a escala gráfica anterior (1 cm = 350 km), a distância medida entre duas cidades seja de 2 cm. Qual seria a distância real entre essas cidades?",
+    "opcoes": [
+      "350 km.",
+      "175 km.",
+      "700 km.",
+      "1400 km.",
+      "70 km.",
+      "200 km.",
+      "500 km.",
+      "100 km."
+    ],
+    "respostaCorreta": "700 km.",
+    "imagem": "figura03.png",
+    "feedbackCorreto": "Isso mesmo! Basta multiplicar a medida no mapa pela equivalência da escala: 2 cm * 350 km/cm = 700 km. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "Para calcular a distância real, multiplique a distância medida no mapa pela equivalência da escala. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q7",
+    "pergunta": "Dois ciclistas profissionais planejam um treinamento. Usando uma régua, verificaram que no mapa a distância em linha reta entre o ponto de saída e o ponto final do trajeto que iriam percorrer de bicicleta era de 2,4 centímetros. Sabendo que a escala do mapa é de 1:4.890.000, qual a distância real, em quilômetros, que será percorrida pelos atletas?",
+    "opcoes": [
+      "11,736 km.",
+      "117,36 km.",
+      "1173,6 km.",
+      "11736 km.",
+      "489 km.",
+      "240 km.",
+      "4890 km.",
+      "24 km."
+    ],
+    "respostaCorreta": "117,36 km.",
+    "imagem": "figura04.png",
+    "feedbackCorreto": "Perfeito! O cálculo (2,4 cm * 4.890.000 cm/cm) e a conversão para km resultam em 117,36 km. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "Lembre-se de converter a escala numérica para unidades consistentes (cm para km) antes de calcular a distância real. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q8",
+    "pergunta": "O pai do Armandinho explica que os fusos horários existem por causa do giro da Terra. Qual o movimento da Terra que explica a existência dos fusos horários e a sucessão de dias e noites?",
+    "opcoes": [
+      "Translação.",
+      "Precessão.",
+      "Nutação.",
+      "Rotação.",
+      "Mutação.",
+      "Reversão.",
+      "Oscilação.",
+      "Revolução."
+    ],
+    "respostaCorreta": "Rotação.",
+    "imagem": "figura05.png",
+    "feedbackCorreto": "Muito bem! O movimento de rotação da Terra em torno do seu eixo é o responsável pelos fusos horários e pelo ciclo dia-noite. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "Os fusos horários e a alternância de dias e noites são resultados do movimento de rotação da Terra. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q9",
+    "pergunta": "Rayssa Leal competiu na final do Skate Street em Tóquio no dia 25/07 às 20h00, horário de Brasília. Sabendo que Tóquio está 12 horas à frente do horário de Brasília, qual era o dia e a hora em Tóquio quando Rayssa Leal competiu?",
+    "opcoes": [
+      "12h do dia 25/07.",
+      "20h do dia 25/07.",
+      "8h do dia 26/07.",
+      "8h do dia 25/07.",
+      "20h do dia 26/07.",
+      "00h do dia 26/07.",
+      "10h do dia 25/07.",
+      "14h do dia 26/07."
+    ],
+    "respostaCorreta": "8h do dia 26/07.",
+    "imagem": "figura05.png",
+    "feedbackCorreto": "Isso mesmo! Adicionando 12 horas a 20h00 do dia 25/07, chegamos a 8h00 do dia 26/07 em Tóquio. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "Para calcular o horário em Tóquio, some as 12 horas de diferença ao horário de Brasília e ajuste o dia se necessário. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q10",
+    "pergunta": "A final do Skate Street foi em 25/07 às 20h00 (horário de Brasília). Considerando os fusos horários, qual seria o dia e a hora em Bombaim (GMT+5:30), Londres (GMT+0) e Cairo (GMT+2) respectivamente? (Considerando que GMT é 25/07, 23h00 neste momento).",
+    "opcoes": [
+      "Bombaim: 26/07 04h30min; Londres: 25/07 20h00; Cairo: 25/07 23h00.",
+      "Bombaim: 25/07 23h30min; Londres: 25/07 19h00; Cairo: 25/07 22h00.",
+      "Bombaim: 26/07 02h00; Londres: 25/07 18h00; Cairo: 25/07 21h00.",
+      "Bombaim: 25/07 22h30min; Londres: 25/07 17h00; Cairo: 25/07 20h00.",
+      "Bombaim: 26/07 00h30min; Londres: 25/07 21h00; Cairo: 26/07 00h00.",
+      "Bombaim: 25/07 21h30min; Londres: 25/07 16h00; Cairo: 25/07 19h00.",
+      "Bombaim: 26/07 04h30min; Londres: 25/07 23h00; Cairo: 26/07 01h00.",
+      "Bombaim: 26/07 01h30min; Londres: 25/07 17h00; Cairo: 25/07 21h00."
+    ],
+    "respostaCorreta": "Bombaim: 26/07 04h30min; Londres: 25/07 23h00; Cairo: 26/07 01h00.",
+    "imagem": "figura05.png",
+    "feedbackCorreto": "Muito bem! O cálculo correto dos fusos horários em relação ao GMT (25/07, 23h00) leva a essas datas e horas para Bombaim, Londres e Cairo. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "Calcular fusos horários requer atenção à diferença em relação ao GMT (ou ao fuso de referência) para cada localidade. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q11",
+    "pergunta": "A atmosfera terrestre é uma camada essencial para a vida em nosso planeta. Associe as FUNÇÕES e IMPORTÂNCIAS da atmosfera: FUNÇÕES: A. CAMADA FORMADA POR GASES, B. EFEITO ESTUFA NATURAL, C. ESCUDO NATURAL, D. FILTRO SOLAR NATURAL. IMPORTÂNCIAS: 1. Protege a Terra contra meteoritos e asteroides. 2. Essencial para a respiração dos seres vivos. 3. Mantém estável a temperatura do planeta. 4. Protege os seres vivos dos raios ultravioleta. Qual a associação correta?",
+    "opcoes": [
+      "A-1, B-2, C-3, D-4.",
+      "A-2, B-3, C-1, D-4.",
+      "A-3, B-4, C-2, D-1.",
+      "A-4, B-1, C-3, D-2.",
+      "A-2, B-1, C-4, D-3.",
+      "A-1, B-4, C-2, D-3.",
+      "A-3, B-2, C-1, D-4.",
+      "A-4, B-3, C-1, D-2."
+    ],
+    "respostaCorreta": "A-2, B-3, C-1, D-4.",
+    "imagem": "figura06.png",
+    "feedbackCorreto": "Correto! A atmosfera é vital para a respiração, regulação térmica, proteção contra meteoritos e filtragem UV. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "Revise as funções e importâncias da atmosfera: por exemplo, a camada de gases permite a respiração e o efeito estufa regula a temperatura. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q12",
+    "pergunta": "Uma notícia de 28/10 mencionou que Campinas 'amanheceu com céu nublado e há possibilidade de chuvas localizadas, que podem ser intensas'. Qual das seguintes opções demonstra corretamente as condições atmosféricas em Campinas nesse dia, conforme a notícia?",
+    "opcoes": [
+      "Céu Limpo.",
+      "Tempo Seco.",
+      "Frio.",
+      "Ensolarado.",
+      "Nublado e Chuvoso.",
+      "Céu aberto e sem umidade.",
+      "Ausência de raios.",
+      "Temperaturas muito baixas."
+    ],
+    "respostaCorreta": "Nublado e Chuvoso.",
+    "imagem": "figura07.png",
+    "feedbackCorreto": "Isso mesmo! A notícia indica 'céu nublado' e 'possibilidade de chuvas', descrevendo um dia nublado e chuvoso. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "A notícia descreve claramente um dia com 'céu nublado' e 'chuvas localizadas', o que indica tempo nublado e chuvoso. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q13",
+    "pergunta": "No trecho 'A máxima pode chegar a 27°C, mas o CLIMA no interior do estado será ainda mais abafado, com pancadas de chuva...', a palavra 'CLIMA' foi utilizada corretamente para descrever as condições do dia?",
+    "opcoes": [
+      "Correta, pois 'clima' refere-se às condições meteorológicas de um dia específico.",
+      "Correta, porque 'clima' é sinônimo de 'tempo' e pode ser usado indistintamente.",
+      "Incorreta, pois 'clima' se refere ao estado momentâneo da atmosfera, e não a padrões de longo prazo.",
+      "Incorreta, porque 'clima' diz respeito à média e sucessão dos tipos de tempo observados por um longo período, enquanto o texto descreve uma condição pontual.",
+      "Correta, pois o termo 'clima' é sempre usado em previsões de curto prazo.",
+      "Incorreta, pois a palavra correta para essa situação seria 'geografia'.",
+      "Correta, já que a temperatura máxima é um indicativo climático direto.",
+      "Incorreta, pois 'clima' só pode ser usado para descrever condições de um ano inteiro."
+    ],
+    "respostaCorreta": "Incorreta, porque 'clima' diz respeito à média e sucessão dos tipos de tempo observados por um longo período, enquanto o texto descreve uma condição pontual.",
+    "imagem": "figura07.png",
+    "feedbackCorreto": "Exato! 'Clima' refere-se a um padrão de tempo em longo prazo, não à condição pontual de um dia. A palavra correta seria 'tempo'. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "A palavra 'clima' está incorreta no contexto de uma previsão diária; ela se refere a padrões de longo prazo, enquanto 'tempo' é o estado momentâneo. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q14",
+    "pergunta": "Qual das alternativas explica corretamente como as previsões do tempo são feitas com a maior precisão atualmente?",
+    "opcoes": [
+      "As previsões do tempo são feitas com base na observação visual da atmosfera, sendo possível rever o tempo apenas constatando seu estado.",
+      "As previsões são feitas com base na análise de imagens de satélite que fotografam a superfície terrestre, permitindo aos climatologistas saber como a atmosfera se comportará.",
+      "Previsões de tempo são feitas com base em mapas meteorológicos, através dos quais os meteorologistas conseguem prever o tempo por um longo período, aproximadamente 30 anos.",
+      "Previsões do tempo são feitas com base na análise de dados coletados por satélites meteorológicos, estações de monitoramento em terra e balões com sensores, processados por supercomputadores.",
+      "As previsões dependem exclusivamente da sabedoria popular e da observação de fenômenos naturais como o comportamento de animais.",
+      "Apenas a observação das nuvens e da direção do vento é suficiente para prever com exatidão o tempo.",
+      "As previsões são feitas apenas por meio de modelos matemáticos complexos sem qualquer entrada de dados reais.",
+      "A previsão do tempo é uma arte divinatória sem base científica comprovada."
+    ],
+    "respostaCorreta": "Previsões do tempo são feitas com base na análise de dados coletados por satélites meteorológicos, estações de monitoramento em terra e balões com sensores, processados por supercomputadores.",
+    "imagem": "figura07.png",
+    "feedbackCorreto": "Excelente! A previsão moderna do tempo é um processo complexo que envolve tecnologia avançada e processamento de grandes volumes de dados. (Fonte: Prova-2024.pdf)",
+    "feedbackIncorreto": "A precisão da previsão do tempo hoje se baseia na coleta de dados de diversas fontes tecnológicas e seu processamento por supercomputadores. (Fonte: Prova-2024.pdf)"
+  },
+  {
+    "id": "q15",
+    "pergunta": "A escala cartográfica é um elemento fundamental em mapas, plantas e cartas. Qual é a principal função da escala cartográfica?",
+    "opcoes": [
+      "Indicar a direção dos ventos predominantes em uma região.",
+      "Fornecer informações sobre a vegetação e o relevo de uma área.",
+      "Representar a proporção entre o tamanho de uma superfície na realidade e o seu tamanho reduzido em uma representação cartográfica.",
+      "Determinar a idade geológica do terreno representado.",
+      "Classificar os diferentes tipos de solo existentes em um mapa.",
+      "Estabelecer a legenda dos símbolos utilizados na cartografia.",
+      "Definir as cores usadas para diferenciar os países.",
+      "Medir a profundidade de oceanos e mares."
+    ],
+    "respostaCorreta": "Representar a proporção entre o tamanho de uma superfície na realidade e o seu tamanho reduzido em uma representação cartográfica.",
+    "imagem": "figura08.png",
+    "feedbackCorreto": "Correto! A escala mostra a relação de redução do real para a representação no mapa. (Fonte: Capitulo-8.pdf)",
+    "feedbackIncorreto": "A escala cartográfica serve para informar quantas vezes a realidade foi reduzida para caber no mapa. (Fonte: Capitulo-8.pdf)"
+  },
+  {
+    "id": "q16",
+    "pergunta": "Existem duas maneiras principais de indicar a escala em um mapa: escala numérica e escala gráfica. Qual a diferença principal entre elas?",
+    "opcoes": [
+      "A escala numérica é usada em mapas escolares, enquanto a gráfica é usada em mapas técnicos.",
+      "A escala numérica usa apenas números inteiros, e a gráfica usa decimais.",
+      "A escala numérica é apresentada como uma razão (ex: 1:10000) e a gráfica como uma linha reta dividida em partes iguais, com indicação das medidas reais.",
+      "A escala numérica mede distâncias verticais, e a gráfica mede distâncias horizontais.",
+      "A escala numérica é convertível para diferentes sistemas de medida, e a gráfica não.",
+      "A escala numérica serve para mapas antigos, e a gráfica para mapas modernos.",
+      "A escala numérica não sofre alterações em ampliações/reduções, enquanto a gráfica se altera.",
+      "A escala numérica só é utilizada em representações digitais, e a gráfica em impressas."
+    ],
+    "respostaCorreta": "A escala numérica é apresentada como uma razão (ex: 1:10000) e a gráfica como uma linha reta dividida em partes iguais, com indicação das medidas reais.",
+    "imagem": "figura09.png",
+    "feedbackCorreto": "Isso mesmo! A numérica é uma razão, a gráfica é uma barra para medição direta. (Fonte: Capitulo-8.pdf)",
+    "feedbackIncorreto": "A escala numérica usa uma razão (1:X), e a gráfica é uma barra visual para medir distâncias. (Fonte: Capitulo-8.pdf)"
+  },
+  {
+    "id": "q17",
+    "pergunta": "Considerando a escala numérica 1:50.000, se você medir 1 cm no mapa, quantos metros ele representará na realidade?",
+    "opcoes": [
+      "50 metros.",
+      "500 metros.",
+      "5.000 metros.",
+      "50.000 metros.",
+      "500.000 metros.",
+      "5 centímetros.",
+      "0,5 metros.",
+      "50.000 milímetros."
+    ],
+    "respostaCorreta": "500 metros.",
+    "imagem": "figura10.png",
+    "feedbackCorreto": "Perfeito! 1 cm no mapa é 50.000 cm na realidade, o que equivale a 500 metros. (Fonte: Capitulo-8.pdf)",
+    "feedbackIncorreto": "Lembre-se: 1:50.000 significa 1 cm no mapa = 50.000 cm na realidade. Para metros, divida por 100. (Fonte: Capitulo-8.pdf)"
+  },
+  {
+    "id": "q18",
+    "pergunta": "O movimento de rotação da Terra é responsável por um fenômeno crucial para a vida no planeta. Qual é esse fenômeno e qual o tempo aproximado de duração de uma rotação completa?",
+    "opcoes": [
+      "Translação e cerca de 365 dias.",
+      "Sucessão das estações do ano e cerca de 6 horas.",
+      "Sucessão dos dias e das noites e aproximadamente 24 horas.",
+      "Variação das fases da lua e cerca de 28 dias.",
+      "Formação das marés e cerca de 12 horas.",
+      "Deslocamento das placas tectônicas e milhões de anos.",
+      "Alinhamento dos planetas e um dia terrestre.",
+      "Mudanças climáticas de longo prazo e cerca de 48 horas."
+    ],
+    "respostaCorreta": "Sucessão dos dias e das noites e aproximadamente 24 horas.",
+    "imagem": "figura11.png",
+    "feedbackCorreto": "Correto! A rotação da Terra define o ciclo de 24 horas de dia e noite. (Fonte: Capitulo-4.pdf)",
+    "feedbackIncorreto": "O movimento de rotação da Terra é o que causa a sucessão dos dias e das noites, com duração de aproximadamente 24 horas. (Fonte: Capitulo-4.pdf)"
+  },
+  {
+    "id": "q19",
+    "pergunta": "O sistema de fusos horários foi criado para padronizar a contagem das horas no mundo. Qual o meridiano que serve como fuso inicial para essa contagem?",
+    "opcoes": [
+      "Meridiano do Equador.",
+      "Meridiano de Greenwich.",
+      "Meridiano de Tordesilhas.",
+      "Meridiano de Capricórnio.",
+      "Meridiano de Câncer.",
+      "Meridiano de Paris.",
+      "Meridiano de Roma.",
+      "Meridiano Internacional da Data."
+    ],
+    "respostaCorreta": "Meridiano de Greenwich.",
+    "imagem": "figura12.png",
+    "feedbackCorreto": "Exato! O Meridiano de Greenwich é o marco zero para o sistema de fusos horários. (Fonte: Capitulo-4.pdf)",
+    "feedbackIncorreto": "O meridiano de referência para o sistema de fusos horários é o Meridiano de Greenwich. (Fonte: Capitulo-4.pdf)"
+  },
+  {
+    "id": "q20",
+    "pergunta": "No sistema de fusos horários, como são ajustadas as horas em relação ao meridiano inicial (Greenwich)?",
+    "opcoes": [
+      "Lugares a leste de Greenwich têm horas a menos; a oeste, horas a mais.",
+      "Lugares a leste de Greenwich têm horas a mais; a oeste, horas a menos.",
+      "Todos os lugares têm o mesmo horário, ajustado apenas para o dia seguinte.",
+      "O horário é definido aleatoriamente por cada país, sem relação com Greenwich.",
+      "A cada 15 graus de longitude para leste, subtrai-se uma hora.",
+      "A cada 15 graus de longitude para oeste, soma-se uma hora.",
+      "As horas são adiantadas em regiões polares e atrasadas no equador.",
+      "As horas são sempre as mesmas, mas os dias mudam."
+    ],
+    "respostaCorreta": "Lugares a leste de Greenwich têm horas a mais; a oeste, horas a menos.",
+    "imagem": "figura13.png",
+    "feedbackCorreto": "Correto! Ao se mover para leste, o horário avança; para oeste, ele retrocede. (Fonte: Capitulo-4.pdf)",
+    "feedbackIncorreto": "Lembre-se: a leste de Greenwich, as horas são adiantadas (+); a oeste, as horas são atrasadas (-). (Fonte: Capitulo-4.pdf)"
+  },
+  {
+    "id": "q21",
+    "pergunta": "O Brasil, devido à sua grande extensão territorial no sentido leste-oeste, possui diferentes fusos horários. Quantos fusos horários o Brasil possui e qual deles é considerado o horário oficial brasileiro?",
+    "opcoes": [
+      "Dois fusos; o fuso do Acre.",
+      "Três fusos; o fuso de Fernando de Noronha.",
+      "Quatro fusos; o fuso de Brasília.",
+      "Cinco fusos; o fuso do Rio de Janeiro.",
+      "Apenas um fuso horário para todo o território nacional.",
+      "Seis fusos; o fuso de Manaus.",
+      "Quatro fusos; o fuso de São Paulo.",
+      "Três fusos; o fuso do Mato Grosso."
+    ],
+    "respostaCorreta": "Quatro fusos; o fuso de Brasília.",
+    "imagem": "figura14.png",
+    "feedbackCorreto": "Exato! O Brasil tem 4 fusos horários, e o de Brasília é o oficial. (Fonte: Capitulo-4.pdf)",
+    "feedbackIncorreto": "O Brasil possui 4 fusos horários, e o de Brasília é o nosso horário oficial. (Fonte: Capitulo-4.pdf)"
+  },
+  {
+    "id": "q22",
+    "pergunta": "A atmosfera terrestre é composta por várias camadas. Qual é a camada mais baixa da atmosfera, onde ocorrem a maioria dos fenômenos meteorológicos, como ventos, chuvas e furacões?",
+    "opcoes": [
+      "Estratosfera.",
+      "Mesosfera.",
+      "Termosfera.",
+      "Exosfera.",
+      "Troposfera.",
+      "Ionosfera.",
+      "Ozonosfera.",
+      "Hidrosfera."
+    ],
+    "respostaCorreta": "Troposfera.",
+    "imagem": "figura15.png",
+    "feedbackCorreto": "Correto! A Troposfera é onde vivemos e onde ocorrem todos os fenômenos do tempo. (Fonte: Capitulo-14.pdf)",
+    "feedbackIncorreto": "A camada mais próxima da superfície terrestre e onde ocorrem os fenômenos meteorológicos é a Troposfera. (Fonte: Capitulo-14.pdf)"
+  },
+  {
+    "id": "q23",
+    "pergunta": "Além da Troposfera, a atmosfera possui outras camadas com características distintas. Qual camada abriga a camada de gás ozônio (O3), responsável por filtrar os raios ultravioleta do Sol?",
+    "opcoes": [
+      "Troposfera.",
+      "Mesosfera.",
+      "Exosfera.",
+      "Estratosfera.",
+      "Termosfera.",
+      "Ionosfera.",
+      "Magnetosfera.",
+      "Cromosfera."
+    ],
+    "respostaCorreta": "Estratosfera.",
+    "imagem": "figura16.png",
+    "feedbackCorreto": "Muito bem! A camada de ozônio, essencial para a vida, está na Estratosfera. (Fonte: Capitulo-14.pdf)",
+    "feedbackIncorreto": "A camada de ozônio, que filtra os raios UV, encontra-se na Estratosfera. (Fonte: Capitulo-14.pdf)"
+  },
+  {
+    "id": "q24",
+    "pergunta": "O Capítulo 14 distingue 'tempo meteorológico' de 'clima'. Qual a definição correta de tempo meteorológico?",
+    "opcoes": [
+      "É a média e a sucessão dos tipos de tempo observados por um longo período (aproximadamente 30 anos).",
+      "É o estado momentâneo das condições do ar atmosférico em certo lugar ou região do planeta.",
+      "É a condição predominante da temperatura global ao longo de várias décadas.",
+      "É a representação gráfica das massas de ar em um planisfério.",
+      "É a variação da pressão atmosférica em diferentes altitudes.",
+      "É a força com que o vento sopra em uma determinada região.",
+      "É a quantidade de chuvas que caem em um ano em uma localidade.",
+      "É a oscilação das temperaturas entre o dia e a noite."
+    ],
+    "respostaCorreta": "É o estado momentâneo das condições do ar atmosférico em certo lugar ou região do planeta.",
+    "imagem": "figura17.png",
+    "feedbackCorreto": "Exato! Tempo meteorológico é a condição atual, momentânea, da atmosfera. (Fonte: Capitulo-14.pdf)",
+    "feedbackIncorreto": "Tempo meteorológico se refere ao estado da atmosfera em um dado momento e lugar. Não confunda com 'clima', que é a média de longo prazo. (Fonte: Capitulo-14.pdf)"
+  },
+  {
+    "id": "q25",
+    "pergunta": "A previsão do tempo é de grande importância para diversas atividades humanas. Qual das alternativas abaixo NÃO representa uma importância da previsão do tempo?",
+    "opcoes": [
+      "Permitir que agricultores programem o momento do plantio ou da colheita.",
+      "Ajudar controladores de voo e comandantes de navios a estabelecer rotas mais seguras.",
+      "Alertar a população sobre a ocorrência de desastres naturais, como enchentes e fortes vendavais.",
+      "Influenciar diretamente as estações do ano, alterando o clima global.",
+      "Apoiar agências de turismo na programação de passeios e viagens.",
+      "Auxiliar na gestão de recursos hídricos, prevenindo secas prolongadas.",
+      "Permitir a preparação para fenômenos atmosféricos adversos como tempestades de neve.",
+      "Contribuir para o planejamento de eventos ao ar livre."
+    ],
+    "respostaCorreta": "Influenciar diretamente as estações do ano, alterando o clima global.",
+    "imagem": "figura18.png",
+    "feedbackCorreto": "Correto! A previsão do tempo nos ajuda a nos adaptar, mas não altera as estações do ano ou o clima global. (Fonte: Capitulo-14.pdf)",
+    "feedbackIncorreto": "A previsão do tempo é crucial para o planejamento, mas ela não tem o poder de alterar as estações do ano ou o clima global, que são fenômenos de escala maior. (Fonte: Capitulo-14.pdf)"
+  },
+  {
+    "id": "q26",
+    "pergunta": "As previsões do tempo meteorológico atuais alcançam alta precisão. Qual o conjunto de tecnologias que mais contribui para essa precisão, conforme descrito no capítulo?",
+    "opcoes": [
+      "Apenas a observação de sinais da natureza e o uso de ditos populares.",
+      "O uso de imagens de satélites artificiais em órbita, estações de monitoramento em terra e balões com sensores, processados por supercomputadores.",
+      "Exclusivamente a análise de mapas meteorológicos históricos para identificar padrões.",
+      "A coleta de informações por meio de aviões meteorológicos e navios de pesquisa.",
+      "O acompanhamento das fases da lua e a influência dos astros no clima.",
+      "A consulta a meteorologistas experientes que fazem previsões com base em sua vivência.",
+      "A utilização de barômetros e termômetros manuais em larga escala.",
+      "A interpretação de sonhos e visões sobre o futuro do tempo."
+    ],
+    "respostaCorreta": "O uso de imagens de satélites artificiais em órbita, estações de monitoramento em terra e balões com sensores, processados por supercomputadores.",
+    "imagem": "figura19.png",
+    "feedbackCorreto": "Exato! A tecnologia de ponta é fundamental para a precisão das previsões meteorológicas modernas. (Fonte: Capitulo-14.pdf)",
+    "feedbackIncorreto": "A precisão das previsões do tempo é garantida pela combinação de satélites, estações de monitoramento e o poder de processamento de supercomputadores. (Fonte: Capitulo-14.pdf)"
+  }
+]

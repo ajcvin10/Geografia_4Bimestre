@@ -1,0 +1,242 @@
+/* style.css */
+
+/* Importação da fonte Poppins, já presente no seu HTML */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* DEFINIÇÃO DE VARIÁVEIS CSS (CUSTOM PROPERTIES) */
+/* Facilita a manutenção e futuras mudanças de tema */
+:root {
+    --primary-color: #007bff;          /* Azul vibrante para destaque */
+    --primary-dark: #0056b3;           /* Azul mais escuro para hover */
+    --secondary-color: #6c757d;        /* Cinza para texto secundário */
+    --background-dark: #1a1a1a;        /* Fundo principal escuro */
+    --container-bg: #2c2c2c;           /* Fundo do container do quiz */
+    --text-light: #e0e0e0;             /* Texto claro padrão */
+    --text-lighter: #f0f0f0;           /* Texto mais claro para títulos */
+    --text-muted: #a0a0a0;             /* Texto muted para infos */
+    --option-bg-default: #3b3b3b;      /* Fundo padrão dos botões de opção */
+    --option-border-default: #555;     /* Borda padrão dos botões de opção */
+    --option-hover-bg: #4a4a4a;        /* Fundo hover dos botões de opção */
+    --success-color: #28a745;          /* Verde para acerto */
+    --success-bg-light: #d4edda;       /* Fundo claro para feedback de sucesso */
+    --success-border-light: #c3e6cb;   /* Borda clara para feedback de sucesso */
+    --error-color: #dc3545;            /* Vermelho para erro */
+    --error-bg-light: #f8d7da;         /* Fundo claro para feedback de erro */
+    --error-border-light: #f5c6cb;     /* Borda clara para feedback de erro */
+    --shadow-light: rgba(0, 0, 0, 0.4); /* Sombra para o container */
+    --shadow-btn-hover: rgba(0, 0, 0, 0.2); /* Sombra para botões em hover */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: var(--background-dark); /* Usando variável de tema escuro */
+    color: var(--text-light); /* Cor do texto padrão */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.quiz-container {
+    background-color: var(--container-bg); /* Fundo do container mais escuro */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px var(--shadow-light); /* Sombra suave */
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: var(--primary-color); /* Título principal */
+    margin-bottom: 20px;
+    font-size: 2.2em;
+}
+
+h2 {
+    color: var(--text-lighter); /* Subtítulos */
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+#quiz-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: var(--text-muted); /* Cor para informações do header */
+}
+
+#question-area {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+#question-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 8px var(--shadow-light);
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+    align-items: stretch; /* Garante que os botões tenham a mesma altura */
+    justify-items: stretch;
+}
+
+.option-button {
+    background-color: var(--option-bg-default); /* Fundo padrão do botão */
+    color: var(--text-light); /* Texto do botão */
+    border: 1px solid var(--option-border-default); /* Borda padrão */
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    text-align: center;
+    width: 100%;
+    word-wrap: break-word; /* Garante que o texto longo quebre a linha */
+}
+
+.option-button:hover:not(:disabled) {
+    background-color: var(--option-hover-bg); /* Fundo hover */
+    border-color: var(--primary-color); /* Borda hover */
+    box-shadow: 0 2px 4px var(--shadow-btn-hover);
+}
+
+/* ESTILOS DE FOCO PARA ACESSIBILIDADE */
+.option-button:focus:not(:disabled),
+.action-button:focus {
+    outline: 2px solid var(--primary-color); /* Anel de foco claro */
+    outline-offset: 3px; /* Espaçamento do anel */
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.25); /* Sombra para o foco */
+}
+
+/* Estilos para feedback dos botões */
+.option-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7; /* Mais transparente para indicar desativado */
+}
+
+/* 1. Resposta CORRETA (sempre verde, seja ela a escolhida ou não) */
+.option-button.correct {
+    background-color: var(--success-color); /* Verde */
+    color: white;
+    border-color: var(--success-color);
+    box-shadow: 0 0 10px rgba(40, 167, 69, 0.5);
+}
+
+/* 2. Resposta SELECIONADA pelo usuário, mas que é INCORRETA (vermelha) */
+.option-button.selected:not(.correct) {
+    background-color: var(--error-color); /* Vermelho */
+    color: white;
+    border-color: var(--error-color);
+    box-shadow: 0 0 10px rgba(220, 53, 69, 0.5);
+}
+
+/* Área de feedback - Ajustado para ser mais neutro, a cor do texto indicará certo/errado */
+#feedback-area {
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: 600;
+    background-color: var(--container-bg); /* Inicialmente neutro */
+    border: 1px solid var(--option-border-default); /* Borda neutra */
+    color: var(--text-light); /* Cor do texto padrão */
+}
+
+/* Classes para feedback dinâmico (serão adicionadas/removidas via JS) */
+#feedback-area.correct-feedback {
+    background-color: var(--success-bg-light);
+    border-color: var(--success-border-light);
+    color: var(--success-color);
+}
+
+#feedback-area.incorrect-feedback {
+    background-color: var(--error-bg-light);
+    border-color: var(--error-border-light);
+    color: var(--error-color);
+}
+
+
+#feedback-text {
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+#feedback-gif {
+    max-width: 150px; /* Tamanho do GIF, ajuste conforme preferir */
+    height: auto; /* Mantém a proporção */
+    margin-top: 10px; /* Espaço entre o texto e o GIF */
+    pointer-events: none; /* Permite interagir com elementos que estão por baixo do GIF (se houver) */
+    display: block; /* Garante que o GIF esteja em sua própria linha */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.action-button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 25px;
+    display: inline-block;
+}
+
+.action-button:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px var(--shadow-btn-hover);
+}
+
+.screen {
+    width: 100%;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Responsividade básica para telas menores */
+@media (max-width: 480px) {
+    .options-grid {
+        grid-template-columns: 1fr; /* Em telas muito pequenas, uma coluna */
+        gap: 10px;
+    }
+    .quiz-container {
+        padding: 20px;
+        border-radius: 8px;
+    }
+    h1 {
+        font-size: 1.8em;
+    }
+    h2 {
+        font-size: 1.3em;
+    }
+    .option-button {
+        padding: 10px 12px;
+        font-size: 0.95em;
+    }
+    .action-button {
+        padding: 10px 20px;
+        font-size: 1em;
+        margin-top: 20px;
+    }
+}

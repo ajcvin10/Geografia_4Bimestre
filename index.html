@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Um divertido quiz de Geografia feito para testar conhecimentos sobre o mundo e aprender de forma interativa!">
+    <meta name="author" content="Andre Carvalho">
+    <title>Quiz de Geografia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="start-screen" class="screen">
+            <h1>Quiz de Geografia</h1>
+            <p>Prepare-se para testar seus conhecimentos e se divertir com o mundo!</p>
+            <button id="start-button" class="action-button">Começar Quiz</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hidden">
+            <h1>Quiz de Geografia</h1>
+            <div id="quiz-header">
+                <p>Questão: <span id="question-counter">0/0</span></p>
+                <p>Pontuação: <span id="score-counter">0</span></p>
+            </div>
+            <div class="question-area">
+                <h2 id="question-text"></h2>
+                <!-- Novo elemento para a imagem da pergunta -->
+                <img id="question-image" src="" alt="Imagem da Questão" class="hidden">
+                <div id="options-container" class="options-grid">
+                    <!-- Opções de resposta serão injetadas aqui pelo JS -->
+                </div>
+            </div>
+            <!-- Área de feedback -->
+            <div id="feedback-area" class="hidden">
+                <img id="feedback-gif" src="" alt="Feedback" class="hidden">
+                <p id="feedback-text" class="hidden"></p>
+            </div>
+            <button id="next-button" class="action-button hidden">Próxima Questão</button>
+        </div>
+
+        <div id="result-screen" class="screen hidden">
+            <h1>Quiz Finalizado!</h1>
+            <p>Você completou o quiz!</p>
+            <p>Sua pontuação final foi: <span id="final-score">0</span></p>
+            <button id="restart-button" class="action-button">Tentar Novamente</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
